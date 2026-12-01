@@ -121,8 +121,9 @@ La restauration d'Omeka S sur l'hébergement Cloud a été réalisée ; 12 resso
 
 ### Démonstration en ligne
 
-- [Interface web Ex6](https://artificialinquiries.42web.io/omeka-s-cloud/response.html)
-- [Omeka S (administration)](https://artificialinquiries.42web.io/omeka-s-cloud/admin)
+## Application Artificial Inquiries — Ex6a et Ex6b
+
+[Accéder à l'application](https://artinq.alwaysdata.net/omeka-s-cloud/response.html)
 
 L’application repose sur **Omeka S 4.2.1**, un vocabulaire RDF personnalisé, **7 modèles de ressources** et **12 ressources de démonstration**. Les relations relient notamment les tâches, catégories, évaluations, critères et niveaux d’attente.
 
@@ -167,4 +168,4 @@ L'application est accessible ici : https://artificialinquiries.42web.io/omeka-s-
 
 **Installation :** Omeka S et le backend nécessitent un hébergement PHP/MySQL, ici InfinityFree. Déposer l'interface et le backend sur le serveur et renseigner la configuration privée du serveur.
 
-**Démonstration :** https://artificialinquiries.42web.io/omeka-s-cloud/response.html
+**Démonstration :** https://artinq.alwaysdata.net/omeka-s-cloud/response.html
