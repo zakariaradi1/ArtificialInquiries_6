@@ -160,7 +160,7 @@ Le tableau de bord Omeka S et les 12 ressources ont été observés sur l’inst
 
 ## Utilisation et déploiement de la démonstration
 
-L'application est accessible ici : https://artificialinquiries.42web.io/omeka-s-cloud/response.html
+L'application est accessible ici : https://artinq.alwaysdata.net/omeka-s-cloud/response.html
 
 **Fonctionnement :** le visiteur crée un compte et se connecte. Il peut consulter les ressources RDF et soumettre une demande de création, modification ou suppression. La demande reste en attente jusqu'à validation ou refus par un administrateur. Le propriétaire peut aussi gérer les rôles administrateurs.
 
